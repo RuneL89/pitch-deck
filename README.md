@@ -1,5 +1,7 @@
 # Rune Lauritzen pitch deck on GitHub Pages
 
+**Live site:** https://runel89.github.io/pitch-deck/
+
 Everything is inside `index.html`: styles, scripts, fonts, portrait and illustrations. No build step, package manager or external CDN is needed. It also works offline by double-clicking `index.html`.
 
 ## Files in this zip
