@@ -1,38 +1,26 @@
-# Rune Lauritzen pitch deck on GitHub Pages
+# Rune Lauritzen - First Interview Deck (GitHub Pages package)
 
 **Live site:** https://runel89.github.io/pitch-deck/
 
-Everything is inside `index.html`: styles, scripts, fonts, portrait and illustrations. No build step, package manager or external CDN is needed. It also works offline by double-clicking `index.html`.
+Files at repository root:
+- `index.html`: self-contained presentation (fonts, portrait, illustrations and scripts embedded; works offline too).
+- `.nojekyll`: disables Jekyll processing on GitHub Pages.
+- `README.md`: these notes.
 
-## Files in this zip
-- `index.html` — the presentation (place this at the repository root)
-- `.nojekyll` — tells GitHub Pages to serve files directly without Jekyll processing
-- `README.md` — these instructions
+## Privacy note before sharing a URL
+This build is intended for presenting from your own screen. Private speaker notes are embedded inside the HTML source (open them with `N`), so anyone who views page source can read them. Use this package for your own hosting or backup. Do not send the public URL to your interviewer if you want those notes to stay private. Slide 5 does not store or collect any notes.
 
-## Publish on GitHub Pages
-
-1. Unzip this package so `index.html` sits at the root of your repository (not inside a subfolder).
-2. Push the files to a GitHub repository. You can upload them directly in the GitHub web interface, or use git:
-
-   ```bash
-   git init
-   git add index.html .nojekyll
-   git commit -m "Add interview pitch deck"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-   git push -u origin main
-   ```
-
-3. In the GitHub repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Source: Deploy from a branch**.
-5. Under **Branch**, select `main` and `/ (root)`, then click **Save**.
-6. GitHub shows your Pages URL once it is ready (usually within one or two minutes).
+## GitHub Pages setup
+1. Unzip so `index.html` sits at the root of your repository (not inside a subfolder).
+2. Push `index.html` and `.nojekyll` to the `main` branch.
+3. In GitHub, open **Settings -> Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
 
 ## Controls
-- Arrow keys or touch swipe: previous / next slide
-- Keys 1–4 or bottom tabs: jump to the four sections
+- Arrow keys: previous / next slide
+- W: jump straight to the discussion mind map
+- N: private speaker notes
 - G: slide overview
-- N: private speaker notes (hide before screen sharing; excluded from printing)
 - F: fullscreen
-- P or printer icon: export a 7-page PDF
-- Download icon: save a clean standalone copy of the HTML
+- P: print or save 5-page PDF (private speaker notes excluded)
+- Slide 5: click a bubble to read its full question in the bar at the bottom.
